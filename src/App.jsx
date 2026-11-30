@@ -8,6 +8,7 @@ const App = ()=>{
       <Routes>
         <Route path='/' element={<Layout />}>
           <Route index element={<LandingPage />} />
+          <Route path="*" element={<p>Page not found</p>} />
         </Route>
       </Routes>
     </>
